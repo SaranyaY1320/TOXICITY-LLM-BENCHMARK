@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+scipy
+joblib
+pyyaml
+tqdm
+regex
+matplotlib
+plotly
+psutil
+fair-esm
+transformers
